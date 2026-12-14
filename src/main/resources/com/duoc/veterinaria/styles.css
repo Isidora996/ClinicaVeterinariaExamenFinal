@@ -1,0 +1,120 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", "Arial";
+    -fx-font-size: 13px;
+    -fx-accent: #7b6ef6;
+    -fx-focus-color: #7b6ef6;
+}
+
+.raiz {
+    -fx-background-color: #f5f3fb;
+}
+
+.titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3f3566;
+}
+
+.subtitulo {
+    -fx-font-size: 13px;
+    -fx-text-fill: #7a7394;
+}
+
+.seccion {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4b4174;
+}
+
+.tarjeta {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 14 16 16 16;
+    -fx-effect: dropshadow(gaussian, rgba(63, 53, 102, 0.10), 10, 0, 0, 2);
+}
+
+.modo {
+    -fx-text-fill: #6b6585;
+    -fx-font-style: italic;
+}
+
+.conteo {
+    -fx-text-fill: #6b6585;
+}
+
+.barra-filtro {
+    -fx-background-color: #ece8fa;
+    -fx-background-radius: 8;
+    -fx-padding: 8 12 8 12;
+}
+
+.button {
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.boton-principal {
+    -fx-background-color: #7b6ef6;
+    -fx-text-fill: white;
+}
+
+.boton-principal:hover {
+    -fx-background-color: #6656ea;
+}
+
+.boton-info {
+    -fx-background-color: #3d9bd6;
+    -fx-text-fill: white;
+}
+
+.boton-info:hover {
+    -fx-background-color: #2f86bd;
+}
+
+.boton-peligro {
+    -fx-background-color: #e05666;
+    -fx-text-fill: white;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #c94352;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.campo-error {
+    -fx-border-color: #e05666;
+    -fx-border-width: 2;
+    -fx-border-radius: 4;
+    -fx-control-inner-background: #fff1f3;
+}
+
+.table-view {
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #ddd8ef;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #3f3566;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #7b6ef6;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: white;
+}
+
+.ficha {
+    -fx-padding: 4 8 4 8;
+}
+
+.ficha-clave {
+    -fx-font-weight: bold;
+    -fx-text-fill: #4b4174;
+}
